@@ -1,3 +1,5 @@
+
+
 # Tgui-rs
 Rust Bindings for Termux GUI
 
@@ -8,6 +10,10 @@ Rust Bindings for Termux GUI
 
 ## How to Use
 For the time being, please refer the tests, examples and source code.
+Run an example with:
+```bash
+cargo run --example hello_world
+```
 I will add docs later.
 
 
